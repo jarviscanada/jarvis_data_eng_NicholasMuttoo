@@ -42,9 +42,20 @@ CREATE TABLE bookings (
 
 
 
-###### Question 1: Show all members 
+###### SQL Queries
+```sql
+INSERT INTO facilities (facid, name, membercost, guestcost, initialoutlay, monthlymaintenance)
+VALUES (9, 'Spa', 20, 30, 1000000, 800);
+```
+```sql
+INSERT INTO facilities (facid, name, membercost, guestcost, initialoutlay, monthlymaintenance)
+SELECT COALESCE(MAX(facid), -1) + 1, 'Spa', 20, 30, 1000000, 800
+FROM facilities;
+```
 
-
+```sql
+Update facilities set initialoutlay = 10000 where facid =1
+```
 
 ###### Question 2: Lorem ipsum...
 
