@@ -35,14 +35,14 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_demo](http
 
 
 ## Highlighted Projects
-**Web app for resturant** [[GitHub](https://github.com/jarviscanada/jarvis_profile_builder)]: Suspendisse a tincidunt odio. Suspendisse posuere luctus aliquet. Quisque magna tellus, tempor vitae arcu sed, volutpat scelerisque lacus. Aliquam varius pulvinar dapibus. Ut a tincidunt sem. Aenean sollicitudin fringilla erat ut imperdiet. Phasellus fermentum, enim vitae laoreet elementum, eros nisl hendrerit lorem.
+**Engineering Capstone: LoRa based GPS cat tracker and app** [[GitHub](https://oct-tmu.netlify.app/)]: Built an outdoor GPS LoRa based pet tracker and full stack tracker app as an engineering Capstone project. Delivered a working backend database built using SQLAlchemy. Developed an API to receive GPS location and deliver data to the frontend app using a Flask RESTful API.
 
 **Machine Learning**: Suspendisse a tincidunt odio. Suspendisse posuere luctus aliquet. Quisque magna tellus, tempor vitae arcu sed, volutpat scelerisque lacus. Aliquam varius pulvinar dapibus. Ut a tincidunt sem. Aenean sollicitudin fringilla erat ut imperdiet. Phasellus fermentum, enim vitae laoreet elementum, eros nisl hendrerit lorem.
 
 
 ## Professional Experiences
 
-**Software Developer, Jarvis (2020-present)**: Donec mattis sed justo et sagittis. Vestibulum lacinia nulla ipsum. Curabitur imperdiet nibh vitae leo lacinia laoreet. Nullam accumsan, lectus ut maximus ultricies, augue justo egestas mi, vel bibendum felis.
+**Software Developer, Jarvis (2026-present)**: Developed a linux cluster hardware usage monitoring system using PostGreSQL and bash scripting. Built a PSQL database to store customer membership and facility booking data. 
 
 **Product Manager Intern, SOTI (2024-2025)**: Ran two Agile Android feature development teams as lead product manager. Provided internal packaged software solution analysis and recommendation for $200,000/year enterprise license purchase (Product Management software). Delivered Power BI dashboard integrated with Jira of internal product management statistics. 
 
@@ -50,17 +50,8 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_demo](http
 
 
 ## Education
-**XYZ university (2012-2016)**, Bachelor of Applied Sciences, Electrical and Computer Engineering
-- Scholarship
-- Dean's List (2015, 2016): Ut enim ad minim veniam
-- GPA: 3.8/4.0
-
-**XYZ university (2016-2018)**, Master of Engineering, Electrical and Computer Engineering
+**Toronto Metropolitan University (2021-2026)**, Bachelor of Engineering, Computer Engineering
 
 
 ## Miscellaneous
 - Udacity Machine Learning (2019)
-- Winner
-- Basketball player
-- Competitive gaming
-- Volunteer, ABC Food bank: Ut enim ad minim veniam
