@@ -42,7 +42,7 @@ CREATE TABLE bookings (
 
 
 
-##### SQL Queries
+
 ###### Modifying Data
 Question 1: Insert some data into a table
 ```sql
