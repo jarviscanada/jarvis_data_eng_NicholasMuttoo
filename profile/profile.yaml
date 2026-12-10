@@ -1,7 +1,8 @@
+
 # Preferred name (Characters only)
 name: "Nicholas Muttoo"
 # Your GitHub repo root URL
-github_repo_root_url: https://github.com/jarviscanada/jarvis_data_eng_demo
+github_repo_root_url: https://github.com/jarviscanada/jarvis_data_eng_NicholasMuttoo
 
 # Introduce yourself, your academic and professional background.
 # What excites you about the software industry and your passion. At least 80 words
@@ -22,7 +23,7 @@ skills:
     - Microsoft Power BI and Power BI DAX
     - RESTful APIs
     - ServiceNow
-    - HTML/CSS/Javascript
+    - HTML/CSS/JavaScript
     - SQLAlchemy
   # At least 5 skills
   familiar:
@@ -36,16 +37,16 @@ skills:
 jarvis_projects:
   - name: "Cluster Monitor"
     git_url: "/linux_sql"
-    # The project description allows hiring managers to understand your project and technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
+    # The project description allows hiring managers to understand your project and technologies you used (e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: Suspendisse a tincidunt odio. Suspendisse posuere luctus aliquet. Quisque magna tellus, tempor vitae arcu sed, volutpat scelerisque lacus. Aliquam varius pulvinar dapibus. Ut a tincidunt sem. Aenean sollicitudin fringilla erat ut imperdiet. Phasellus fermentum, enim vitae laoreet elementum, eros nisl hendrerit lorem.
+    description: Developed a project that runs an automated hardware usage script on every member of a network and saves the data to a centralized database. This system is built for a network of computers executing intensive tasks. One example could be a distributed cloud computing system, monitoring the usage and using that data to determine where to send the next task. The technologies used include PostgreSQL, Docker, crontab and Bash scripting to run the project as well as Git and GitHub throughout the development process.
   - name: "Core Java Apps"
     git_url: "/core_java"
     description:
-      - "Twitter App: Curabitur laoreet tristique leo, eget suscipit nisi. Sed in sodales ex. Maecenas vitae tincidunt dui, et eleifend quam."
-      - "JDBC App: Curabitur laoreet tristique leo, eget suscipit nisi. Sed in sodales ex. Maecenas vitae tincidunt dui, et eleifend quam."
-      - "Grep App: Curabitur laoreet tristique leo, eget suscipit nisi. Sed in sodales ex. Maecenas vitae tincidunt dui, et eleifend quam."
-  - name: "Springboot App"
+      - "Twitter App: Not Started"
+      - "JDBC App: Not Started"
+      - "Grep App: Not Started"
+  - name: "Spring Boot App"
     git_url: "/springboot"
     description: ""
   - name: "Python Data Analytics"
@@ -64,52 +65,45 @@ jarvis_projects:
 # List of personal or academic projects
 # Feel free to add more projects
 highlighted_projects:
-    #project name
-  - name: "Engineering Capstone: LoRa based GPS cat tracker and app"
-    #URL is optional
+  # Project name
+  - name: "Engineering Capstone: LoRa-Based GPS Outdoor Cat Tracker and App"
+    # URL is optional
     git_url: "https://oct-tmu.netlify.app/"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: Built an outdoor GPS LoRa based pet tracker and full stack tracker app as an engineering Capstone project. Delivered a working backend database built using SQLAlchemy. Developed an API to receive GPS location and deliver data to the frontend app using a Flask RESTful API.
-  - name: "Machine Learning"
-    git_url:
-    description: Suspendisse a tincidunt odio. Suspendisse posuere luctus aliquet. Quisque magna tellus, tempor vitae arcu sed, volutpat scelerisque lacus. Aliquam varius pulvinar dapibus. Ut a tincidunt sem. Aenean sollicitudin fringilla erat ut imperdiet. Phasellus fermentum, enim vitae laoreet elementum, eros nisl hendrerit lorem.
+    description: Built an outdoor GPS LoRa-based pet tracker and full-stack tracker app as an engineering capstone project. Delivered a working backend database built using SQLAlchemy. Developed an API to receive GPS location and deliver data to the frontend app using a Flask RESTful API.
 
-#List of professional experience
-#The job description allows hiring managers to understand your job and the technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
-#The description must be more than 25 words. If your experience is not software related, please focus on soft skills and achievements (e.g. team collaboration, problem-solving, improvements, communication).
+# List of professional experience
+# The job description allows hiring managers to understand your job and the technologies you used (e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
+# The description must be more than 25 words. If your experience is not software related, please focus on soft skills and achievements (e.g. team collaboration, problem-solving, improvements, communication).
 professional_experience:
-  #Write your Jarvis role as a professional experience rather than training.
+  # Write your Jarvis role as a professional experience rather than training.
   - title: "Software Developer"
     company: "Jarvis"
     duration: "2026-present"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Developed a linux cluster hardware usage monitoring system using PostGreSQL and bash scripting. Built a PSQL database to store customer membership and facility booking data. "
+    description: "Developed a Linux cluster hardware usage monitoring system using PostgreSQL and Bash scripting. Built a PostgreSQL database to store customer membership and facility booking data. "
   - title: "Product Manager Intern"
     company: "SOTI"
     duration: "2024-2025"
-    description: "Ran two Agile Android feature development teams as lead product manager. Provided internal packaged software solution analysis and recommendation for $200,000/year enterprise license purchase (Product Management software). Delivered Power BI dashboard integrated with Jira of internal product management statistics. "
+    description: "Ran two Agile Android feature development teams as lead product manager. Provided internal packaged software solution analysis and recommendations for a $200,000/year enterprise license purchase (Product Management software). Delivered a Power BI dashboard integrated with Jira of internal product management statistics. "
   - title: "Business Systems Analyst Co-Op"
     company: "CIBC"
     duration: "2022-2022 & 2023-2023"
-    description: "Resolved incidents as a member of the ServiceNow Production Support Team. Diagnosed and resolved over 4,000 ServiceNow automation task errors that had clogged the production support pipeline for over four years, by conducting root cause analysis. Worked directly with internal customers to diagnose and resolve issues. Managed Production Support team's mailbox, responding to 50 inquires a day. 
-"
+    description: "Resolved incidents as a member of the ServiceNow Production Support Team. Diagnosed and resolved over 4,000 ServiceNow automation task errors that had clogged the production support pipeline for over four years, by conducting root cause analysis. Worked directly with internal customers to diagnose and resolve issues. Managed the Production Support team's mailbox, responding to 50 inquiries a day."
 
-#List of edcuation
-education: 
+# List of education
+education:
   - school_name: "Toronto Metropolitan University"
     duration: "2021-2026"
     degree: "Bachelor of Engineering"
     department: "Computer Engineering"
-    # optional
-    awards_achievements: 
+    # Optional
+    awards_achievements:
 
-
-
-#Optional section
+# Optional section
 others:
-    #category
+  # Category
   - title: "Certificates"
-    #list of items
+    # List of items
     bullets:
-      - "Udacity Machine Learning (2019)"
-
+      - "Dominican Republic Volunteer trip: Travelled with Canadian charity H2O4ALL to the Dominican Republic to help deliver safe water filters to communities without safe drinking water. Independently raised $1350 for the mission"
