@@ -1,5 +1,5 @@
 # Introduction
-
+This project aims to create a simple database for a club that tracks members, bookings and facilities. The database is built in PostgreSQL and all tables and queries were made through the PostgreSQL CLI. The project was built using Git and the GitFlow methodology. The users of this database want to store their membership data and bookings in a centralized database so they can run their club more efficiently. The members are stored in their own table and relate to other members through the recommended by field as well as bookings where they are in a one to many relationship. A booking relates to the member that booked it and the facility they booked.
 # SQL Queries
 
 ###### Table Setup (DDL)
