@@ -1,6 +1,6 @@
 # Nicholas Muttoo . Jarvis Consulting
 
-Nicholas is a Computer Engineering graduate from Toronto Metropolitan University. He has professional experience as a Business Systems Analyst and as a Product Manager. His passion for technology came from retro computing and retro video games. TBD
+Nicholas is a Computer Engineering graduate from Toronto Metropolitan University. He has professional experience as a Business Systems Analyst and Product Manager. He worked as a Business Systems Analyst at CIBC for two co-op terms on the ServiceNow support team, followed by a role as a Product Manager at SOTI, where he managed two Android feature development teams. His passion for technology originated from retro computing and retro video games. He is particularly excited about data engineering and data analytics, and how these industries continue to evolve and create new opportunities for innovation.
 
 ## Skills
 
