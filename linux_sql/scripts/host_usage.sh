@@ -1,3 +1,5 @@
+#!/bin/sh
+
 #Args
 psql_host=$1
 psql_port=$2
